@@ -1,0 +1,66 @@
+{
+  "repo": "radial-average-l1-fourier-disproof",
+  "zenodo_record_id": 24774195,
+  "doi": "10.5281/zenodo.24774195",
+  "doi_url": "https://doi.org/10.5281/zenodo.24774195",
+  "conceptdoi": "10.5281/zenodo.24774194",
+  "conceptdoi_url": "https://doi.org/10.5281/zenodo.24774194",
+  "record_html": "https://zenodo.org/record/24774195",
+  "publication_date": "2026-12-03",
+  "version": "1.0.0",
+  "title": "Nowhere-Vanishing Fourier Transform Is Not Necessary for L1 Translate-Approximation of Radial Averages: A Formally Verified Disproof in Lean 4",
+  "creators": [
+    {
+      "name": "litangking",
+      "affiliation": "理塘学术俱乐部",
+      "orcid": "0009-0004-8721-354X"
+    },
+    {
+      "name": "bian, yv",
+      "affiliation": "理塘学术俱乐部",
+      "orcid": "0009-0002-6149-1264"
+    },
+    {
+      "name": "bei, hanhai",
+      "affiliation": "理塘学术俱乐部",
+      "orcid": "0009-0002-3372-995X"
+    },
+    {
+      "name": "freeman",
+      "affiliation": "理塘学术俱乐部",
+      "orcid": "0009-0004-0913-7297"
+    },
+    {
+      "name": "12gg",
+      "affiliation": "理塘学术俱乐部",
+      "orcid": "0009-0001-2046-7703"
+    },
+    {
+      "name": "SANG, YAN",
+      "affiliation": "理塘学术俱乐部",
+      "orcid": "0009-0001-8935-8572"
+    },
+    {
+      "name": "JKLORI",
+      "affiliation": "理塘学术俱乐部",
+      "orcid": "0009-0003-8860-3972"
+    },
+    {
+      "name": "zorda",
+      "affiliation": "理塘学术俱乐部",
+      "orcid": "0009-0003-7762-847X"
+    },
+    {
+      "name": "Jasm1ne",
+      "affiliation": "理塘学术俱乐部",
+      "orcid": "0009-0002-4589-3749"
+    }
+  ],
+  "files": [
+    "mo-92533.lean",
+    "prior_art_report.json",
+    "radial-average-l1-fourier-disproof-v1.0.0.pdf",
+    "review_harness_report.json",
+    "verification_report.json"
+  ]
+}

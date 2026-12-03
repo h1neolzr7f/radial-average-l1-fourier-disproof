@@ -1,6 +1,7 @@
 # Nowhere-Vanishing Fourier Transform Is Not Necessary for $L^1$ Translate-Approximation of Radial Averages (`mo-92533`)
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.33.1-blue)](lean/lean-toolchain)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24774195.svg)](https://doi.org/10.5281/zenodo.24774195)
 [![License: MIT / CC-BY-4.0](https://img.shields.io/badge/License-MIT%20%2F%20CC--BY--4.0-green.svg)](LICENSE)
 
 Formally verified Lean 4 disproof (`OMA.disproof` for `OMA.S_mo_92533.main`), companion preprint, independent pure-Python verifier, and primary-source prior-art audit addressing [MathOverflow Question 92533](https://mathoverflow.net/questions/92533) (*"Do the translates of integrable function approximate its radial part?"*, posed by `spr` on March 29, 2012 and formalized in Lean 4 by `@AndrewG179` in `lefttosolve2/open-math-agents`).
