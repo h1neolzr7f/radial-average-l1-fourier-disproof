@@ -1,0 +1,147 @@
+{
+  "paper_review_checks": [
+    {
+      "check": "Claim-Evidence: Proof SHA-256 digest (134d53ab7da840226680e06adc23c1dc61b2d8ecd429b9076bc1f7d9ff74b231)",
+      "pass": true
+    },
+    {
+      "check": "Claim-Evidence: Statement SHA-256 digest (80fd709c529a8f4f9c897a728018755bdf9e5a1d3ed0536f3fd4409bbfa767c2)",
+      "pass": true
+    },
+    {
+      "check": "Claim-Evidence: Lean proof lines (127)",
+      "pass": true
+    },
+    {
+      "check": "Claim-Evidence: Lean proof bytes (5{,}603)",
+      "pass": true
+    },
+    {
+      "check": "Claim-Evidence: Lean statement lines (30)",
+      "pass": true
+    },
+    {
+      "check": "Claim-Evidence: Lean statement bytes (1{,}267)",
+      "pass": true
+    },
+    {
+      "check": "Claim-Evidence: Theorem/lemma count (8)",
+      "pass": true
+    },
+    {
+      "check": "Claim-Evidence: Definition count (2)",
+      "pass": true
+    },
+    {
+      "check": "Claim-Evidence: B2 first Bessel zero u1 (3.831705970208)",
+      "pass": true
+    },
+    {
+      "check": "Claim-Evidence: B2 first zero radius r1 (0.609834945633)",
+      "pass": true
+    },
+    {
+      "check": "Claim-Evidence: B3 first Bessel zero u1 (4.493409457909)",
+      "pass": true
+    },
+    {
+      "check": "Claim-Evidence: B3 first zero radius r1 (0.715148326562)",
+      "pass": true
+    },
+    {
+      "check": "Claim-Evidence: Non-radial L1 distance (4.417951)",
+      "pass": true
+    },
+    {
+      "check": "Claim-Evidence: Polar grid cells (12{,}800)",
+      "pass": true
+    },
+    {
+      "check": "Claim-Evidence: Non-radial K=4 L1 error (1.090612)",
+      "pass": true
+    },
+    {
+      "check": "Claim-Evidence: Non-radial K=64 L1 error (0.062837)",
+      "pass": true
+    },
+    {
+      "check": "Lean declaration traceability (10 declarations)",
+      "pass": true,
+      "missing": []
+    },
+    {
+      "check": "Attribution & scope honesty: credits spr, @AndrewG179, Wiener, Schwartz, Malliavin, and scope",
+      "pass": true
+    },
+    {
+      "check": "Locked 9-author ORCID roster present in main.tex (including zorda & Jasm1ne)",
+      "pass": true,
+      "missing": []
+    },
+    {
+      "check": "Typography: zero spaces inside \\code{}/\\tcode{} (\\nolinkurl safety)",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "check": "LaTeX zero severe Overfull hbox (>10pt)",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "check": "LaTeX zero Undefined refs/citations",
+      "pass": true,
+      "hits": []
+    },
+    {
+      "check": "LaTeX zero Missing character warnings",
+      "pass": true,
+      "hits": []
+    }
+  ],
+  "zenodo_readiness_audit": {
+    "score": 100.0,
+    "badge": "READY",
+    "dimensions": {
+      "metadata_40pct": {
+        "score": 100.0,
+        "checks": {
+          ".zenodo.json exists": true,
+          ".zenodo.json valid schema": true,
+          "CITATION.cff exists": true,
+          "LICENSE exists": true,
+          "README.md exists": true
+        }
+      },
+      "structure_25pct": {
+        "score": 100.0,
+        "checks": {
+          "README entry point clear": true,
+          "Ordered scripts/ present": true,
+          "Separated lean/ & paper/ & reports/": true,
+          "No junk files": true,
+          ".gitignore present": true
+        }
+      },
+      "reproducibility_20pct": {
+        "score": 100.0,
+        "checks": {
+          "lean-toolchain pinned": true,
+          "lakefile.toml present": true,
+          "No hardcoded absolute paths": true,
+          "Makefile / workflow present": true
+        },
+        "abs_path_files": []
+      },
+      "content_15pct": {
+        "score": 100.0,
+        "checks": {
+          "Repo size < 100MB": true,
+          "Zero secrets/tokens detected": true
+        },
+        "secret_hits": [],
+        "total_bytes": 5087403
+      }
+    }
+  }
+}

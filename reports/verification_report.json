@@ -1,0 +1,243 @@
+{
+  "generated_at_utc": "2026-12-03T08:16:11Z",
+  "problem_id": "mo-92533",
+  "polarity": "disproof",
+  "verifier": "independent-pure-stdlib-python",
+  "runtime_seconds": 0.1912,
+  "proof_sha256": "134d53ab7da840226680e06adc23c1dc61b2d8ecd429b9076bc1f7d9ff74b231",
+  "statement_sha256": "80fd709c529a8f4f9c897a728018755bdf9e5a1d3ed0536f3fd4409bbfa767c2",
+  "static_hygiene": {
+    "proof_sha256": "134d53ab7da840226680e06adc23c1dc61b2d8ecd429b9076bc1f7d9ff74b231",
+    "statement_sha256": "80fd709c529a8f4f9c897a728018755bdf9e5a1d3ed0536f3fd4409bbfa767c2",
+    "proof_lines": 127,
+    "proof_bytes": 5603,
+    "statement_lines": 30,
+    "statement_bytes": 1267,
+    "theorem_and_lemma_count": 8,
+    "definition_count": 2,
+    "theorem_and_lemma_names": [
+      "rot1_eq_one",
+      "isProb_\u03bc1",
+      "isMulLeftInv_\u03bc1",
+      "integrable_f1",
+      "radial_f1",
+      "fourier_f1_one",
+      "disproof_proof",
+      "OMA.disproof"
+    ],
+    "definition_names": [
+      "\u03bc1",
+      "f1"
+    ],
+    "forbidden_token_hits": {},
+    "has_oma_disproof_entry": true,
+    "imports_statement_module": true
+  },
+  "lean_witness_verification": {
+    "dimension_n": 1,
+    "so1_cardinality": 1,
+    "so1_elements": [
+      1
+    ],
+    "f1_l1_norm": 1.0,
+    "max_radial_identity_diff": 0.0,
+    "translate_approx_m": 1,
+    "translate_approx_c0": 1.0,
+    "translate_approx_v0": 0.0,
+    "translate_approx_l1_error": 0.0,
+    "fourier_f1_at_1_abs_quadrature": 4.917858469895561e-17,
+    "fourier_f1_at_1_exact": 0.0,
+    "max_quad_vs_closed_error": 3.291816446416951e-14,
+    "frequency_samples": [
+      {
+        "xi": 0.0,
+        "quad_re": 1.0,
+        "quad_im": 0.0,
+        "quad_abs": 1.0,
+        "closed_abs": 1.0,
+        "quad_vs_closed_err": 0.0
+      },
+      {
+        "xi": 0.25,
+        "quad_re": 0.636619772367581,
+        "quad_im": -0.636619772367582,
+        "quad_abs": 0.9003163161571063,
+        "closed_abs": 0.9003163161571061,
+        "quad_vs_closed_err": 1.047382306668854e-15
+      },
+      {
+        "xi": 0.5,
+        "quad_re": 0.0,
+        "quad_im": -0.636619772367583,
+        "quad_abs": 0.6366197723675826,
+        "closed_abs": 0.6366197723675814,
+        "quad_vs_closed_err": 1.2212942168186277e-15
+      },
+      {
+        "xi": 1.0,
+        "quad_re": -0.0,
+        "quad_im": 0.0,
+        "quad_abs": 4.917858469895561e-17,
+        "closed_abs": 3.8981718325193755e-17,
+        "quad_vs_closed_err": 1.7173970596056555e-17
+      },
+      {
+        "xi": -1.0,
+        "quad_re": -0.0,
+        "quad_im": -0.0,
+        "quad_abs": 4.917858469895561e-17,
+        "closed_abs": 3.8981718325193755e-17,
+        "quad_vs_closed_err": 1.7173970596056555e-17
+      },
+      {
+        "xi": 1.5,
+        "quad_re": -0.0,
+        "quad_im": -0.212206590789227,
+        "quad_abs": 0.2122065907892267,
+        "closed_abs": 0.2122065907891938,
+        "quad_vs_closed_err": 3.291816446416951e-14
+      },
+      {
+        "xi": 2.0,
+        "quad_re": -0.0,
+        "quad_im": -0.0,
+        "quad_abs": 7.02951667671408e-17,
+        "closed_abs": 3.8981718325193755e-17,
+        "quad_vs_closed_err": 6.921087715318797e-17
+      },
+      {
+        "xi": -2.0,
+        "quad_re": -0.0,
+        "quad_im": 0.0,
+        "quad_abs": 7.02951667671408e-17,
+        "closed_abs": 3.8981718325193755e-17,
+        "quad_vs_closed_err": 6.921087715318797e-17
+      },
+      {
+        "xi": 3.0,
+        "quad_re": -0.0,
+        "quad_im": -0.0,
+        "quad_abs": 6.493264850016348e-17,
+        "closed_abs": 3.8981718325193755e-17,
+        "quad_vs_closed_err": 6.782572294894936e-17
+      }
+    ]
+  },
+  "higher_dimensional_radial_witnesses": {
+    "n1_o1_symmetric_box": {
+      "l1_norm": 1.0,
+      "verified_integer_zeros": [
+        {
+          "xi": 1,
+          "quad_abs": 1.3462528259957714e-16,
+          "exact_sinc": 0.0
+        },
+        {
+          "xi": 2,
+          "quad_abs": 1.4526418486889422e-17,
+          "exact_sinc": 0.0
+        },
+        {
+          "xi": 3,
+          "quad_abs": 3.893657677692743e-17,
+          "exact_sinc": 0.0
+        }
+      ]
+    },
+    "n2_unit_disk_B2": {
+      "l1_norm_exact": 3.141592653589793,
+      "quad_vs_closed_err_at_0": 4.440892098500626e-15,
+      "quad_vs_closed_err_at_0_5": 1.1102230246251565e-16,
+      "zero_spheres": [
+        {
+          "k": 1,
+          "bessel_j1_zero": 3.831705970208,
+          "frequency_radius_r": 0.609834945633,
+          "closed_abs": 3.41272786505986e-14,
+          "quadrature_abs": 3.522258377914326e-14
+        },
+        {
+          "k": 2,
+          "bessel_j1_zero": 7.015586669816,
+          "frequency_radius_r": 1.116565297191,
+          "closed_abs": 6.686756653899375e-15,
+          "quadrature_abs": 3.5963580179973254e-15
+        },
+        {
+          "k": 3,
+          "bessel_j1_zero": 10.173468135063,
+          "frequency_radius_r": 1.619157742083,
+          "closed_abs": 1.4442941128073313e-14,
+          "quadrature_abs": 5.915566409041547e-14
+        }
+      ]
+    },
+    "n3_unit_ball_B3": {
+      "l1_norm_exact": 4.1887902047863905,
+      "quad_vs_closed_err_at_0": 0.0,
+      "quad_vs_closed_err_at_0_5": 1.1968204205459188e-13,
+      "zero_spheres": [
+        {
+          "k": 1,
+          "bessel_j32_zero": 4.493409457909,
+          "frequency_radius_r": 0.715148326562,
+          "closed_abs": 4.843983580352847e-15,
+          "quadrature_abs": 9.905061672050577e-14
+        },
+        {
+          "k": 2,
+          "bessel_j32_zero": 7.725251836938,
+          "frequency_radius_r": 1.229512016478,
+          "closed_abs": 4.90529545378106e-15,
+          "quadrature_abs": 1.762530223123266e-13
+        },
+        {
+          "k": 3,
+          "bessel_j32_zero": 10.904121659429,
+          "frequency_radius_r": 1.735444862174,
+          "closed_abs": 1.9563290667178998e-15,
+          "quadrature_abs": 2.5784541668362663e-13
+        }
+      ]
+    }
+  },
+  "nonradial_n2_witness_verification": {
+    "dimension_n": 2,
+    "shift_vector": [
+      1.0,
+      0.0
+    ],
+    "l1_norm_f_exact": 3.14159265359,
+    "l1_norm_Rf_quadrature": 3.14159265359,
+    "strict_nonradial_distance_l1": 4.417951,
+    "polar_grid": {
+      "n_rho": 80,
+      "n_phi": 160,
+      "total_cells": 12800
+    },
+    "first_fourier_zero_radius": 0.609834945633,
+    "uniform_translate_convergence": [
+      {
+        "K_translates": 4,
+        "l1_error_approx": 1.090612
+      },
+      {
+        "K_translates": 8,
+        "l1_error_approx": 0.525921
+      },
+      {
+        "K_translates": 16,
+        "l1_error_approx": 0.257351
+      },
+      {
+        "K_translates": 32,
+        "l1_error_approx": 0.131171
+      },
+      {
+        "K_translates": 64,
+        "l1_error_approx": 0.062837
+      }
+    ]
+  },
+  "verdict": "ALL_CHECKS_PASSED"
+}

@@ -1,0 +1,79 @@
+{
+  "title": "Nowhere-Vanishing Fourier Transform Is Not Necessary for L1 Translate-Approximation of Radial Averages: A Formally Verified Disproof in Lean 4",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-03",
+  "creators": [
+    {
+      "name": "litangking",
+      "affiliation": "理塘学术俱乐部",
+      "orcid": "0009-0004-8721-354X"
+    },
+    {
+      "name": "bian, yv",
+      "affiliation": "理塘学术俱乐部",
+      "orcid": "0009-0002-6149-1264"
+    },
+    {
+      "name": "bei, hanhai",
+      "affiliation": "理塘学术俱乐部",
+      "orcid": "0009-0002-3372-995X"
+    },
+    {
+      "name": "freeman",
+      "affiliation": "理塘学术俱乐部",
+      "orcid": "0009-0004-0913-7297"
+    },
+    {
+      "name": "12gg",
+      "affiliation": "理塘学术俱乐部",
+      "orcid": "0009-0001-2046-7703"
+    },
+    {
+      "name": "SANG, YAN",
+      "affiliation": "理塘学术俱乐部",
+      "orcid": "0009-0001-8935-8572"
+    },
+    {
+      "name": "JKLORI",
+      "affiliation": "理塘学术俱乐部",
+      "orcid": "0009-0003-8860-3972"
+    },
+    {
+      "name": "zorda",
+      "affiliation": "理塘学术俱乐部",
+      "orcid": "0009-0003-7762-847X"
+    },
+    {
+      "name": "Jasm1ne",
+      "affiliation": "理塘学术俱乐部",
+      "orcid": "0009-0002-4589-3749"
+    }
+  ],
+  "description": "<p>By Wiener's Tauberian theorem (1932), if an integrable function f in L1(R^n) has a nowhere-vanishing Fourier transform, then the closed linear span of its translates equals all of L1(R^n), and hence contains the SO(n)-radial average R(f)(x) = integral_{SO(n)} f(kx) dk. Addressing MathOverflow Question 92533 (posed by spr in March 2012 and formalized in Lean 4 by @AndrewG179 as OMA.S_mo_92533.main), we present a self-contained, kernel-verified Lean 4 disproof (OMA.disproof) showing that a nowhere-vanishing Fourier transform is strictly not necessary for R(f) to lie in the L1-closure of the linear span of translates of f.</p><p><strong>Proof Architecture:</strong> The 127-line (5,603-byte) Lean 4.33.1 + Mathlib formalization (8 theorems/lemmas, 2 definitions; zero sorry, zero axiom, zero native_decide) instantiates n = 1, the unique left-invariant probability measure mu1 = delta_1 on SO(1) = {1}, and the nonzero indicator function f1(x) = 1_{[0,1]}(x_0). It proves integrability via volume_preserving_funUnique, establishes exact radial invariance radial(mu1, f1) = f1 (giving L1 approximation error 0 < eps via the single translate m = 1, c_0 = 1, v_0 = 0), and evaluates fourier(f1)(1) = integral_0^1 exp(-2*pi*i*t) dt = 0 via the Fundamental Theorem of Calculus (intervalIntegral.integral_eq_sub_of_hasDerivAt).</p><p><strong>Mathematical Scope &amp; Independent Verification:</strong> We transparently contextualize why the failure of necessity is not a one-dimensional or trivial-rotation artifact: the same refutation extends to every dimension n &gt;= 1 via O(1)-symmetric indicators 1_{[-1/2,1/2]}, SO(n)-invariant ball indicators 1_{B_n} whose Fourier transforms vanish on infinitely many concentric Bessel zero spheres J_{n/2}(2*pi*||xi||) = 0, and genuinely non-radial functions such as shifted ball indicators 1_{B_n}(x - x_0) and convolutions h * 1_{B_n}. We also analyze the full minimal-condition question via Fourier hull inclusion Z(f_hat) subseteq Z(R(f)_hat), Hahn-Banach annihilators, and the failure of spectral synthesis for spheres in R^n (n &gt;= 3) due to Schwartz (1948) and Malliavin (1959). A standalone pure-stdlib Python verifier independently validates static Lean hygiene and numerically certifies the Lean witness f1 alongside higher-dimensional radial and non-radial witnesses.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Fourier analysis",
+    "Wiener Tauberian theorem",
+    "radial average",
+    "translation-invariant subspaces",
+    "spectral synthesis",
+    "Bessel functions",
+    "Lean 4",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/h1neolzr7f/radial-average-l1-fourier-disproof",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://mathoverflow.net/questions/92533",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Corresponding author: litangking (dinglitangking@gmail.com; GitHub: h1neolzr7f). Original question posed by spr on MathOverflow 92533 (2012-03-29); formalized in Lean 4 by @AndrewG179 as OMA.S_mo_92533.main in lefttosolve2/open-math-agents (PR #174470). Proof SHA-256: 134d53ab7da840226680e06adc23c1dc61b2d8ecd429b9076bc1f7d9ff74b231."
+}

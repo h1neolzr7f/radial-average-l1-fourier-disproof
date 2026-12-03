@@ -1,0 +1,253 @@
+{
+  "generated_at_utc": "2026-12-03T08:20:46Z",
+  "problem_id": "mo-92533",
+  "lefttosolve_primary_audit": {
+    "upstream_commit_checked": "29f946d4efcaf4e1e9ed52160fa9005c7bcde8b3",
+    "statement_exists_on_main": true,
+    "proof_merged_on_main": false,
+    "competing_pending_prs": {},
+    "pending_as_of": "2026-12-03T08:07:43.421Z"
+  },
+  "zenodo_records": [
+    {
+      "query": "\"radial average\" \"Fourier transform\" \"Lean\"",
+      "doi": "10.5281/zenodo.23375871",
+      "title": "An independent check of the local Fourier compiler in OpenAI's preprint \"An explicit power saving for the exact discrete Fourier transform\": exact and numerical tests, depth, cost, and limits",
+      "publication_date": "2026-10-14",
+      "creators": [
+        "Pylypenko, Oleksandr"
+      ]
+    },
+    {
+      "query": "\"radial average\" \"Fourier transform\" \"Lean\"",
+      "doi": "10.5281/zenodo.15065641",
+      "title": "Fourier Transform",
+      "publication_date": "2025-03-21",
+      "creators": [
+        "UGent"
+      ]
+    },
+    {
+      "query": "\"radial average\" \"Fourier transform\" \"Lean\"",
+      "doi": "10.5061/dryad.44j0zpcc3",
+      "title": "Possibility of bridge inspection through drive-by vehicles",
+      "publication_date": "2020-08-31",
+      "creators": [
+        "Yang, Mijia",
+        "Liu, Chang"
+      ]
+    },
+    {
+      "query": "\"radial average\" \"Fourier transform\" \"Lean\"",
+      "doi": "10.5281/zenodo.10162",
+      "title": "The Quest for Consistency and Accuracy of Spectroscopic Parameters in HITRAN: Bridge between Archive and Application",
+      "publication_date": "2006-06-26",
+      "creators": [
+        "Rothman, Laurence S."
+      ]
+    },
+    {
+      "query": "\"radial average\" \"Fourier transform\" \"Lean\"",
+      "doi": "10.5281/zenodo.159348",
+      "title": "CONVOLUTION STRUCTURE OF FRACTIONAL QUATERNION FOURIER TRANSFORM",
+      "publication_date": "2016-10-05",
+      "creators": [
+        "V. D. Sharma*, P. B. Deshmukh"
+      ]
+    },
+    {
+      "query": "\"radial average\" \"Fourier transform\" \"Lean\"",
+      "doi": "10.5281/zenodo.36661",
+      "title": "Fast Fractional Fourier Transform",
+      "publication_date": "1998-09-08",
+      "creators": [
+        "Labunets, E.V.",
+        "Labunets, V.G."
+      ]
+    },
+    {
+      "query": "\"radial average\" \"Fourier transform\" \"Lean\"",
+      "doi": "10.5281/zenodo.15032000",
+      "title": "Quaternion Domain Fourier Transform",
+      "publication_date": "2014-08-01",
+      "creators": [
+        "Hitzer, Eckhard"
+      ]
+    },
+    {
+      "query": "\"radial average\" \"Fourier transform\" \"Lean\"",
+      "doi": "10.5121/sipij.2018.9602",
+      "title": "Design of Delay Computation Method for Cyclotomic Fast Fourier Transform",
+      "publication_date": "2025-12-24",
+      "creators": [
+        "SIPIJ"
+      ]
+    },
+    {
+      "query": "mo-92533",
+      "doi": "10.5281/zenodo.16102548",
+      "title": "On mammals from New Guinea obtained by the Dutch scientific expeditions of recent years",
+      "publication_date": "1922",
+      "creators": [
+        "Thomas, Oldfield"
+      ]
+    },
+    {
+      "query": "mo-92533",
+      "doi": "10.3390/coatings9020085",
+      "title": "Design of Highly Active Electrodes for Hydrogen Evolution Reaction Based on Mo-Rich Alloys Electrodeposited from Ammonium Acetate Bath",
+      "publication_date": "2019-01-30",
+      "creators": [
+        "Vernickaite Edita",
+        "Bersirova Oksana",
+        "Cesiulis Henrikas",
+        "Tsyntsaru Natalia"
+      ]
+    },
+    {
+      "query": "mo-92533",
+      "doi": "10.5281/zenodo.13986574",
+      "title": "FrancescSerratosa/MO-NanoDatabase: MO-NanoDatabase",
+      "publication_date": "2024-10-24",
+      "creators": [
+        "Serratosa, Francesc",
+        "Segura Alabart, Natàlia"
+      ]
+    },
+    {
+      "query": "mo-92533",
+      "doi": "10.1002/ardp.18691880327",
+      "title": "Wa-mo, Bamboo muchroom, Than-mo",
+      "publication_date": "1869-01-01",
+      "creators": [
+        "Köhler,"
+      ]
+    },
+    {
+      "query": "mo-92533",
+      "doi": "10.5281/zenodo.17064950",
+      "title": "Wandecairang/2025-Mo-RAC: Data Mo RAC",
+      "publication_date": "2025-09-05",
+      "creators": [
+        "Wandecairang",
+        "Michael Short"
+      ]
+    },
+    {
+      "query": "mo-92533",
+      "doi": "10.5281/zenodo.24539587",
+      "title": "MO-ERNAO",
+      "publication_date": "2026-11-25",
+      "creators": [
+        "Sanjalawe, Yousef"
+      ]
+    },
+    {
+      "query": "mo-92533",
+      "doi": "10.5281/zenodo.10401296",
+      "title": "Mo-BiVo4",
+      "publication_date": "2023-12-18",
+      "creators": [
+        "Beranek, Radim",
+        "Streb, Carsten"
+      ]
+    },
+    {
+      "query": "mo-92533",
+      "doi": "10.5281/zenodo.24756832",
+      "title": "MO-ERNAO",
+      "publication_date": "2026-12-02",
+      "creators": [
+        "Sanjalawe, Yousef"
+      ]
+    }
+  ],
+  "arxiv_preprints": [],
+  "openalex_works": [
+    {
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "crossref_bibtex_verification": [
+    {
+      "doi": "10.2307/1968102",
+      "status": "VERIFIED",
+      "title": "Tauberian Theorems",
+      "container": "The Annals of Mathematics",
+      "volume": "33",
+      "issue": "1",
+      "page": "1",
+      "year": 1932
+    },
+    {
+      "doi": "10.1002/9781118165621",
+      "status": "VERIFIED",
+      "title": "Fourier Analysis on Groups",
+      "container": "Wiley",
+      "volume": null,
+      "issue": null,
+      "page": null,
+      "year": 1990
+    },
+    {
+      "doi": "10.1017/CBO9781139165372",
+      "status": "VERIFIED",
+      "title": "An Introduction to Harmonic Analysis",
+      "container": "Cambridge University Press",
+      "volume": null,
+      "issue": null,
+      "page": null,
+      "year": 2004
+    },
+    {
+      "doi": "10.1007/978-1-4939-1194-3",
+      "status": "VERIFIED",
+      "title": "Classical Fourier Analysis",
+      "container": "Graduate Texts in Mathematics",
+      "volume": null,
+      "issue": null,
+      "page": null,
+      "year": 2014
+    },
+    {
+      "doi": "10.1515/9781400883899",
+      "status": "VERIFIED",
+      "title": "Introduction to Fourier Analysis on Euclidean Spaces (PMS-32)",
+      "container": "Princeton University Press",
+      "volume": null,
+      "issue": null,
+      "page": null,
+      "year": 1972
+    },
+    {
+      "doi": "10.1007/BF02684707",
+      "status": "VERIFIED",
+      "title": "Impossibilité de la synthèse spectrale sur les groupes abéliens non compacts",
+      "container": "Publications Mathématiques de l'IHÉS",
+      "volume": "2",
+      "issue": null,
+      "page": "61-68",
+      "year": 1959
+    },
+    {
+      "doi": "10.1007/978-3-030-79876-5_37",
+      "status": "VERIFIED",
+      "title": "The Lean 4 Theorem Prover and Programming Language",
+      "container": "Lecture Notes in Computer Science",
+      "volume": null,
+      "issue": null,
+      "page": "625-635",
+      "year": 2021
+    },
+    {
+      "doi": "10.1145/3372885.3373824",
+      "status": "VERIFIED",
+      "title": "The lean mathematical library",
+      "container": "Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs",
+      "volume": null,
+      "issue": null,
+      "page": "367-381",
+      "year": 2020
+    }
+  ]
+}
