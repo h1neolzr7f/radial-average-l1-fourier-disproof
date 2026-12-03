@@ -1,10 +1,24 @@
 # Nowhere-Vanishing Fourier Transform Is Not Necessary for $L^1$ Translate-Approximation of Radial Averages (`mo-92533`)
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.33.1-blue)](lean/lean-toolchain)
+[![Lean 4 Kernel CI](https://github.com/h1neolzr7f/radial-average-l1-fourier-disproof/actions/workflows/lean-verify.yml/badge.svg)](https://github.com/h1neolzr7f/radial-average-l1-fourier-disproof/actions/workflows/lean-verify.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24774195.svg)](https://doi.org/10.5281/zenodo.24774195)
 [![License: MIT / CC-BY-4.0](https://img.shields.io/badge/License-MIT%20%2F%20CC--BY--4.0-green.svg)](LICENSE)
 
 Formally verified Lean 4 disproof (`OMA.disproof` for `OMA.S_mo_92533.main`), companion preprint, independent pure-Python verifier, and primary-source prior-art audit addressing [MathOverflow Question 92533](https://mathoverflow.net/questions/92533) (*"Do the translates of integrable function approximate its radial part?"*, posed by `spr` on March 29, 2012 and formalized in Lean 4 by `@AndrewG179` in `lefttosolve2/open-math-agents`).
+
+## Formal Statement (Third-Party Frozen)
+
+From [`lean/OMAStatements/S_mo_92533.lean`](lean/OMAStatements/S_mo_92533.lean) (third-party frozen statement by `@AndrewG179`; see [`DEVIATIONS.md`](DEVIATIONS.md)):
+
+```lean
+theorem main : ∀ (n : ℕ) (_ : 0 < n) (μ : Measure (Rot n))
+    [IsProbabilityMeasure μ] [μ.IsMulLeftInvariant] (f : V n → ℂ),
+    Integrable f →
+    (∀ ε : ℝ, 0 < ε → ∃ (m : ℕ) (c : Fin m → ℂ) (v : Fin m → V n),
+      (∫ x, ‖radial μ f x - ∑ j, c j * f (x + v j)‖) < ε) →
+    ∀ ξ : V n, fourier f ξ ≠ 0 := by sorry
+```
 
 ## Main Result
 
@@ -24,6 +38,12 @@ We formally certify (`OMA.disproof`) that a nowhere-vanishing Fourier transform 
 
 - **Lean 4 kernel verification**: `v4.33.1` + Mathlib; `8` theorems/lemmas, `2` definitions; zero `sorry`, `admit`, `axiom`, `native_decide`, or `unsafe`; standard axioms only (`propext`, `Classical.choice`, `Quot.sound`).
 - **Independent Python verifier (`scripts/01_verify_artifact.py`)**: pure Python 3 standard library (`0.19 s`), independently verifying static Lean hygiene, the exact Lean witness $f_1$, Bessel zero spheres of $\mathbf{1}_{B_2}$ ($r_1 \approx 0.609835$) and $\mathbf{1}_{B_3}$ ($r_1 \approx 0.715148$), and explicit $O(K^{-1})$ $L^1$-convergence for the strictly non-radial $\mathbb{R}^2$ witness $f_{\mathrm{shift}}(x) = \mathbf{1}_{B_2}(x - (1,0))$ ($\|f_{\mathrm{shift}} - \mathcal{R}(f_{\mathrm{shift}})\|_{L^1} \approx 4.417951$).
+
+## Scope & Methodology Disclosure
+
+- **Catalog Tier**: `literal_note` (Literal Disproof / Technical Note)
+- **Statement Fidelity**: SCOPE CAVEAT: Refutes OMA.S_mo_92533.main at n = 1 using indicator 1_{[0,1]} where SO(1) is trivial (higher-dimensional ball indicators also refute it).
+- **AI Assistance & Trust Boundary**: Open-access Zenodo preprint (not yet peer-reviewed by a traditional journal). Proof exploration, Lean 4 formalization, and manuscript drafting involved AI-assisted workflows under human curation; mathematical correctness rests solely on the Lean 4.33.1 kernel check against the frozen third-party statement (`OMA.S_mo_92533.main`) running publicly in [`.github/workflows/lean-verify.yml`](.github/workflows/lean-verify.yml) and the independent Python replay script. See [`DEVIATIONS.md`](DEVIATIONS.md).
 
 ## Repository Structure
 
